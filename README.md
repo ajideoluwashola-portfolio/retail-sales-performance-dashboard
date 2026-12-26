@@ -85,17 +85,17 @@ YoY Growth = DIVIDE([Total Sales] - [Sales LY], [Sales LY])
 ### Sales Overview
 Sales, profit and order trends by month, region and category.
 
-![Sales Overview](images/sales-overview.png)
+![Sales Overview](sales-overview.PNG)
 
 ### Product & Discount Analysis
 Product profitability and the effect of discounts on margin.
 
-![Product and Discount Analysis](images/product-discount.png)
+![Product and Discount Analysis](product-discount.PNG)
 
 ### Team & Target Performance
 Representative performance against monthly sales targets.
 
-![Team and Target Performance](images/team-target.png)
+![Team and Target Performance](team-target.PNG)
 
 ## Key Findings (2022–2025)
 
